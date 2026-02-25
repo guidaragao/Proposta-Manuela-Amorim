@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manuela Amorim — Moodboard & Direção Visual</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sage: #7D8E7A;
+    --sage-light: #A8B5A0;
+    --sage-deep: #5C6B58;
+    --terra: #A67B5B;
+    --terra-light: #C4A484;
+    --terra-deep: #8B6344;
+    --ocean: #6B8F9E;
+    --ocean-light: #9BB5BF;
+    --ocean-deep: #4A6E7D;
+    --sand: #E8DDD0;
+    --cream: #F5F0E8;
+    --warm-white: #FAF8F5;
+    --bark: #5C4A3A;
+    --text: #4A4440;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    background: var(--warm-white);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 40px;
+    position: relative;
+    background: linear-gradient(160deg, var(--cream) 0%, var(--sand) 40%, #d4c5b2 100%);
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -20%;
+    right: -10%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(125,142,122,0.15) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: float 12s ease-in-out infinite;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -15%;
+    left: -5%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(107,143,158,0.12) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: float 15s ease-in-out infinite reverse;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(30px, -20px) scale(1.05); }
+  }
+
+  .hero-badge {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--sage-deep);
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 1;
+    opacity: 0;
+    animation: fadeUp 1s ease 0.3s forwards;
+  }
+
+  .hero h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(42px, 7vw, 80px);
+    font-weight: 400;
+    color: var(--bark);
+    line-height: 1.1;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+    opacity: 0;
+    animation: fadeUp 1s ease 0.5s forwards;
+  }
+
+  .hero h1 em { font-style: italic; color: var(--sage-deep); }
+
+  .hero-tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(18px, 2.5vw, 26px);
+    font-weight: 300;
+    font-style: italic;
+    color: var(--terra);
+    max-width: 550px;
+    line-height: 1.6;
+    position: relative;
+    z-index: 1;
+    opacity: 0;
+    animation: fadeUp 1s ease 0.7s forwards;
+  }
+
+  .hero-line {
+    width: 1px;
+    height: 80px;
+    background: linear-gradient(to bottom, var(--terra-light), transparent);
+    margin-top: 50px;
+    position: relative;
+    z-index: 1;
+    opacity: 0;
+    animation: fadeUp 1s ease 0.9s forwards;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ===== DISCLAIMER BANNER ===== */
+  .disclaimer-banner {
+    background: linear-gradient(135deg, var(--sage-deep), var(--ocean-deep));
+    color: var(--cream);
+    text-align: center;
+    padding: 44px 40px;
+  }
+
+  .disclaimer-banner .icon { font-size: 28px; margin-bottom: 14px; display: block; }
+
+  .disclaimer-banner h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 12px;
+  }
+
+  .disclaimer-banner p {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto;
+    opacity: 0.9;
+  }
+
+  .disclaimer-banner p strong { font-weight: 500; }
+
+  /* ===== SECTIONS ===== */
+  section { padding: 100px 40px; }
+
+  .section-label {
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--sage);
+    margin-bottom: 16px;
+  }
+
+  .section-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(30px, 4.5vw, 48px);
+    font-weight: 400;
+    color: var(--bark);
+    margin-bottom: 20px;
+    line-height: 1.2;
+  }
+
+  .section-desc {
+    font-size: 16px;
+    font-weight: 300;
+    color: var(--text);
+    max-width: 600px;
+    line-height: 1.8;
+    opacity: 0.85;
+  }
+
+  /* ===== SUGGESTION NOTE ===== */
+  .suggestion-note {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(125,142,122,0.1);
+    border: 1px dashed rgba(125,142,122,0.35);
+    border-radius: 12px;
+    padding: 12px 20px;
+    margin-top: 20px;
+  }
+
+  .suggestion-note span {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--sage-deep);
+    line-height: 1.5;
+  }
+
+  .suggestion-note .note-icon { font-size: 16px; flex-shrink: 0; }
+
+  /* ===== ESSENCE ===== */
+  .essence { background: var(--cream); text-align: center; }
+
+  .essence-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    max-width: 900px;
+    margin: 60px auto 0;
+  }
+
+  .essence-card {
+    padding: 40px 30px;
+    background: var(--warm-white);
+    border-radius: 20px;
+    border: 1px solid rgba(125,142,122,0.15);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+
+  .essence-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 60px rgba(92,75,58,0.08);
+  }
+
+  .essence-icon { font-size: 36px; margin-bottom: 20px; display: block; }
+
+  .essence-card h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--bark);
+    margin-bottom: 12px;
+  }
+
+  .essence-card p {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.7;
+    color: var(--text);
+    opacity: 0.8;
+  }
+
+  /* ===== MOODBOARD ===== */
+  .moodboard { background: var(--warm-white); }
+
+  .mood-grid {
+    max-width: 1000px;
+    margin: 60px auto 0;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(3, 140px);
+    gap: 12px;
+  }
+
+  .mood-tile {
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s ease;
+  }
+
+  .mood-tile:hover { transform: scale(1.02); }
+
+  .mood-tile:nth-child(1) { grid-column: 1 / 5; grid-row: 1 / 3; background: var(--sage); }
+  .mood-tile:nth-child(2) { grid-column: 5 / 8; grid-row: 1 / 2; background: var(--sand); }
+  .mood-tile:nth-child(3) { grid-column: 8 / 13; grid-row: 1 / 2; background: var(--ocean); }
+  .mood-tile:nth-child(4) { grid-column: 5 / 9; grid-row: 2 / 3; background: var(--terra); }
+  .mood-tile:nth-child(5) { grid-column: 9 / 13; grid-row: 2 / 4; background: var(--bark); }
+  .mood-tile:nth-child(6) { grid-column: 1 / 6; grid-row: 3 / 4; background: var(--cream); }
+  .mood-tile:nth-child(7) { grid-column: 6 / 9; grid-row: 3 / 4; background: var(--sage-light); }
+
+  .mood-tile-text { position: absolute; bottom: 16px; left: 16px; right: 16px; }
+
+  .mood-tile-text span {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    font-style: italic;
+    font-weight: 300;
+  }
+
+  .mood-tile:nth-child(1) .mood-tile-text span,
+  .mood-tile:nth-child(3) .mood-tile-text span,
+  .mood-tile:nth-child(4) .mood-tile-text span,
+  .mood-tile:nth-child(5) .mood-tile-text span { color: var(--warm-white); }
+
+  .mood-tile:nth-child(2) .mood-tile-text span,
+  .mood-tile:nth-child(6) .mood-tile-text span,
+  .mood-tile:nth-child(7) .mood-tile-text span { color: var(--bark); }
+
+  /* ===== PALETTE ===== */
+  .palette { background: var(--warm-white); }
+
+  .palette-container { max-width: 1000px; margin: 0 auto; }
+
+  .palette-colors {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0;
+    margin: 60px 0 40px;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 30px 80px rgba(92,75,58,0.12);
+  }
+
+  .color-block {
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 24px 20px;
+    transition: flex-grow 0.4s ease;
+  }
+
+  .color-block:hover { flex-grow: 1.2; }
+
+  .color-block:nth-child(1) { background: var(--sage); }
+  .color-block:nth-child(2) { background: var(--ocean); }
+  .color-block:nth-child(3) { background: var(--terra); }
+  .color-block:nth-child(4) { background: var(--sand); }
+  .color-block:nth-child(5) { background: var(--cream); }
+
+  .color-name {
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .color-hex {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 300;
+    letter-spacing: 1px;
+    opacity: 0.8;
+  }
+
+  .color-block:nth-child(1) .color-name, .color-block:nth-child(1) .color-hex,
+  .color-block:nth-child(2) .color-name, .color-block:nth-child(2) .color-hex,
+  .color-block:nth-child(3) .color-name, .color-block:nth-child(3) .color-hex { color: var(--warm-white); }
+
+  .color-block:nth-child(4) .color-name, .color-block:nth-child(4) .color-hex,
+  .color-block:nth-child(5) .color-name, .color-block:nth-child(5) .color-hex { color: var(--bark); }
+
+  .palette-explain {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    margin-top: 10px;
+  }
+
+  .palette-use { text-align: center; }
+
+  .palette-use h4 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--bark);
+    margin-bottom: 6px;
+  }
+
+  .palette-use p { font-size: 12px; font-weight: 300; color: var(--text); opacity: 0.7; line-height: 1.5; }
+
+  /* ===== TYPOGRAPHY ===== */
+  .typography { background: var(--bark); color: var(--cream); overflow: hidden; }
+  .typography .section-label { color: var(--sage-light); }
+  .typography .section-title { color: var(--cream); }
+  .typography .section-desc { color: var(--sand); }
+
+  .type-showcase {
+    max-width: 1000px;
+    margin: 70px auto 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+  }
+
+  .type-card {
+    padding: 50px 40px;
+    border: 1px solid rgba(232,221,208,0.12);
+    border-radius: 20px;
+    transition: border-color 0.3s ease;
+  }
+
+  .type-card:hover { border-color: rgba(232,221,208,0.25); }
+
+  .type-role {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--sage-light);
+    margin-bottom: 30px;
+  }
+
+  .type-display { margin-bottom: 30px; }
+  .type-display.serif { font-family: 'DM Serif Display', serif; }
+  .type-display.sans { font-family: 'Jost', sans-serif; }
+
+  .type-display .big { font-size: 52px; line-height: 1.1; color: var(--cream); display: block; margin-bottom: 10px; }
+  .type-display .medium { font-size: 28px; color: var(--sand); display: block; margin-bottom: 8px; }
+  .type-display .small { font-size: 16px; color: var(--terra-light); display: block; font-weight: 300; line-height: 1.6; }
+
+  .type-meta {
+    font-size: 12px;
+    font-weight: 300;
+    color: var(--ocean-light);
+    line-height: 1.7;
+    border-top: 1px solid rgba(232,221,208,0.1);
+    padding-top: 20px;
+  }
+
+  /* ===== BIG DISCLAIMER ===== */
+  .big-disclaimer {
+    background: var(--warm-white);
+    padding: 80px 40px;
+    text-align: center;
+  }
+
+  .big-disclaimer-box {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 50px 40px;
+    background: linear-gradient(145deg, rgba(125,142,122,0.06), rgba(107,143,158,0.06));
+    border: 1.5px dashed rgba(125,142,122,0.3);
+    border-radius: 24px;
+  }
+
+  .big-disclaimer-box .icon { font-size: 40px; margin-bottom: 20px; display: block; }
+
+  .big-disclaimer-box h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: var(--bark);
+    margin-bottom: 16px;
+  }
+
+  .big-disclaimer-box p {
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.9;
+    color: var(--text);
+    max-width: 580px;
+    margin: 0 auto;
+  }
+
+  .big-disclaimer-box p strong { font-weight: 500; color: var(--bark); }
+
+  .disclaimer-list {
+    list-style: none;
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .disclaimer-list li {
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--sage-deep);
+    background: rgba(125,142,122,0.08);
+    padding: 8px 18px;
+    border-radius: 30px;
+  }
+
+  /* ===== LOGO DIRECTIONS ===== */
+  .logos { background: var(--cream); }
+  .logos-inner { max-width: 1100px; margin: 0 auto; }
+
+  .logo-direction { margin-bottom: 80px; }
+  .logo-direction:last-child { margin-bottom: 0; }
+
+  .logo-direction-header { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; }
+
+  .logo-direction-number {
+    font-family: 'DM Serif Display', serif;
+    font-size: 56px;
+    color: var(--sage-light);
+    opacity: 0.4;
+    line-height: 1;
+  }
+
+  .logo-direction-header h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: var(--bark);
+  }
+
+  .logo-direction-desc {
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.8;
+    color: var(--text);
+    opacity: 0.85;
+    max-width: 700px;
+    margin-bottom: 30px;
+  }
+
+  .logo-image-grid { display: grid; gap: 16px; }
+  .logo-image-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+  .logo-image-grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+
+  .logo-image-wrapper {
+    border-radius: 20px;
+    overflow: hidden;
+    background: var(--warm-white);
+    border: 1px solid rgba(125,142,122,0.12);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    position: relative;
+  }
+
+  .logo-image-wrapper:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 50px rgba(92,75,58,0.1);
+  }
+
+  .logo-image-wrapper img {
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+    display: block;
+    padding: 20px;
+    background: var(--warm-white);
+  }
+
+  .logo-image-wrapper .draft-badge {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: rgba(92,75,58,0.85);
+    color: var(--cream);
+    padding: 6px 14px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+  }
+
+  .logo-keywords-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+
+  .logo-keywords-row span {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 30px;
+    border: 1px solid rgba(125,142,122,0.25);
+    color: var(--sage-deep);
+  }
+
+  /* ===== NEXT STEPS ===== */
+  .next-steps {
+    background: linear-gradient(160deg, var(--sage-deep), var(--bark));
+    color: var(--cream);
+    text-align: center;
+    padding: 100px 40px;
+  }
+
+  .next-steps .section-label { color: var(--sage-light); }
+  .next-steps .section-title { color: var(--cream); }
+
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    max-width: 800px;
+    margin: 50px auto 0;
+  }
+
+  .step-item { text-align: center; }
+
+  .step-number {
+    font-family: 'DM Serif Display', serif;
+    font-size: 42px;
+    color: var(--sage-light);
+    opacity: 0.5;
+    margin-bottom: 10px;
+  }
+
+  .step-item h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 8px;
+  }
+
+  .step-item p { font-size: 13px; font-weight: 300; line-height: 1.7; opacity: 0.75; }
+
+  /* ===== FOOTER ===== */
+  .footer { background: var(--bark); text-align: center; padding: 50px 40px; }
+
+  .footer p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    font-style: italic;
+    color: var(--sand);
+    opacity: 0.6;
+  }
+
+  .footer .brand {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-style: normal;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--sage-light);
+    opacity: 0.4;
+    margin-top: 12px;
+    display: block;
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 768px) {
+    section { padding: 70px 24px; }
+    .type-showcase { grid-template-columns: 1fr; gap: 30px; }
+    .logo-image-grid.cols-3 { grid-template-columns: 1fr; }
+    .logo-image-grid.cols-2 { grid-template-columns: 1fr; }
+    .logo-image-wrapper img { height: 260px; }
+    .palette-colors { grid-template-columns: repeat(5, 1fr); }
+    .color-block { height: 180px; }
+    .palette-explain { grid-template-columns: 1fr; gap: 10px; }
+    .mood-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+    .mood-tile { grid-column: auto !important; grid-row: auto !important; min-height: 120px; }
+    .essence-grid { grid-template-columns: 1fr; }
+    .logo-direction-number { font-size: 40px; }
+    .logo-direction-header h3 { font-size: 22px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge">Proposta de Direção Visual</div>
+  <h1>Manuela <em>Amorim</em></h1>
+  <p class="hero-tagline">"Dialogando sobre o adoecimento psi no trabalho"</p>
+  <div class="hero-line"></div>
+</section>
+
+<!-- DISCLAIMER BANNER -->
+<div class="disclaimer-banner">
+  <span class="icon">✨</span>
+  <h2>Este material é um ponto de partida</h2>
+  <p>Tudo o que você vai ver aqui são <strong>sugestões e direcionamentos iniciais</strong>. As cores, tipografias e conceitos de logo servem como base para conversarmos e construirmos juntas a identidade visual perfeita para você. <strong>Nada está definido</strong>. Tudo pode (e deve!) ser ajustado ao seu gosto.</p>
+</div>
+
+<!-- ESSÊNCIA -->
+<section class="essence">
+  <div class="section-label">Essência da Marca</div>
+  <div class="section-title">Quem é Manuela Amorim?</div>
+  <p class="section-desc" style="margin: 0 auto;">Psicóloga com 12 anos de experiência no Sistema Prisional Federal, Mestra pela UFMS. Uma voz que humaniza a conversa sobre saúde mental no ambiente de trabalho.</p>
+
+  <div class="essence-grid">
+    <div class="essence-card">
+      <span class="essence-icon">🌿</span>
+      <h3>Acolhedora</h3>
+      <p>Um espaço seguro onde o trabalhador encontra escuta sem julgamento. A marca respira calma e empatia.</p>
+    </div>
+    <div class="essence-card">
+      <span class="essence-icon">🤝</span>
+      <h3>Humana e Calorosa</h3>
+      <p>Tom de voz próximo, como uma conversa honesta entre duas pessoas. Sem frieza clínica, com presença real.</p>
+    </div>
+    <div class="essence-card">
+      <span class="essence-icon">📖</span>
+      <h3>Intelectual</h3>
+      <p>Base acadêmica sólida que traduz ciência em linguagem acessível. Credibilidade com leveza.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MOODBOARD -->
+<section class="moodboard">
+  <div class="section-label">Moodboard</div>
+  <div class="section-title">Atmosfera Visual</div>
+  <p class="section-desc">Tons terrosos e orgânicos. Luz suave e indireta. Texturas naturais como areia, madeira e folhagens. Minimalismo acolhedor com calor humano.</p>
+  <div class="suggestion-note">
+    <span class="note-icon">💡</span>
+    <span>Sugestão de clima visual baseada nas suas referências do Pinterest.</span>
+  </div>
+
+  <div class="mood-grid">
+    <div class="mood-tile"><div class="mood-tile-text"><span>natureza e acolhimento</span></div></div>
+    <div class="mood-tile"><div class="mood-tile-text"><span>luz suave</span></div></div>
+    <div class="mood-tile"><div class="mood-tile-text"><span>profundidade e calma</span></div></div>
+    <div class="mood-tile"><div class="mood-tile-text"><span>terra e raízes</span></div></div>
+    <div class="mood-tile"><div class="mood-tile-text"><span>confiança e solidez</span></div></div>
+    <div class="mood-tile"><div class="mood-tile-text"><span>leveza e clareza</span></div></div>
+    <div class="mood-tile"><div class="mood-tile-text"><span>crescimento</span></div></div>
+  </div>
+</section>
+
+<!-- PALETA -->
+<section class="palette">
+  <div class="palette-container">
+    <div class="section-label">Sugestão de Paleta</div>
+    <div class="section-title">5 cores, uma história</div>
+    <p class="section-desc">Verde, azul e marrom como você pediu, reinterpretados em tons orgânicos e sofisticados que traduzem acolhimento, intelectualidade e natureza.</p>
+    <div class="suggestion-note">
+      <span class="note-icon">💡</span>
+      <span>As cores são sugestões e podem ser ajustadas conforme sua preferência.</span>
+    </div>
+
+    <div class="palette-colors">
+      <div class="color-block"><div class="color-name">Sage</div><div class="color-hex">#7D8E7A</div></div>
+      <div class="color-block"><div class="color-name">Ocean</div><div class="color-hex">#6B8F9E</div></div>
+      <div class="color-block"><div class="color-name">Terra</div><div class="color-hex">#A67B5B</div></div>
+      <div class="color-block"><div class="color-name">Sand</div><div class="color-hex">#E8DDD0</div></div>
+      <div class="color-block"><div class="color-name">Cream</div><div class="color-hex">#F5F0E8</div></div>
+    </div>
+
+    <div class="palette-explain">
+      <div class="palette-use"><h4>Principal</h4><p>Logo, destaques, ícones</p></div>
+      <div class="palette-use"><h4>Acento</h4><p>Links, gráficos, variação</p></div>
+      <div class="palette-use"><h4>Destaque quente</h4><p>CTAs, títulos, atenção</p></div>
+      <div class="palette-use"><h4>Base secundária</h4><p>Cards, stories, separadores</p></div>
+      <div class="palette-use"><h4>Base principal</h4><p>Fundo geral, respiro</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TIPOGRAFIA -->
+<section class="typography">
+  <div style="text-align: center;">
+    <div class="section-label">Sugestão de Tipografia</div>
+    <div class="section-title">A voz visual da marca</div>
+    <p class="section-desc" style="margin: 0 auto;">Uma serif elegante para títulos que transmite intelectualidade e calor, combinada com uma sans serif leve e moderna para textos corridos.</p>
+    <div class="suggestion-note" style="border-color: rgba(168,181,160,0.3); background: rgba(168,181,160,0.08);">
+      <span class="note-icon">💡</span>
+      <span style="color: var(--sage-light);">Sugestão de combinação tipográfica. Podemos explorar outras opções.</span>
+    </div>
+  </div>
+
+  <div class="type-showcase">
+    <div class="type-card">
+      <div class="type-role">Títulos e Destaques</div>
+      <div class="type-display serif">
+        <span class="big">DM Serif Display</span>
+        <span class="medium">Acolhimento com presença</span>
+        <span class="small">Elegante, calorosa e com personalidade. Perfeita para títulos de posts, capas de destaque e materiais institucionais.</span>
+      </div>
+      <div class="type-meta">Serif com curvas suaves que evocam sofisticação sem rigidez.</div>
+    </div>
+
+    <div class="type-card">
+      <div class="type-role">Corpo e Interface</div>
+      <div class="type-display sans">
+        <span class="big" style="font-weight: 300;">Jost</span>
+        <span class="medium" style="font-weight: 300;">Clareza e leveza</span>
+        <span class="small">Sans serif geométrica e leve, excelente para textos longos, legendas e bio. Alta legibilidade em telas.</span>
+      </div>
+      <div class="type-meta">Inspirada na Bauhaus com toque contemporâneo. Limpa e funcional.</div>
+    </div>
+  </div>
+</section>
+
+<!-- BIG DISCLAIMER BEFORE LOGOS -->
+<div class="big-disclaimer">
+  <div class="big-disclaimer-box">
+    <span class="icon">🎨</span>
+    <h2>Importante: sobre os conceitos de logo</h2>
+    <p>As imagens a seguir são <strong>apenas direcionamentos visuais</strong>, geradas para ilustrar possíveis caminhos criativos. Elas <strong>não são a logo final</strong> e <strong>não serão usadas como logo</strong>. São referências de estilo para você nos dizer qual caminho mais combina com você. A sua logo definitiva será <strong>criada do zero, desenhada exclusivamente</strong> para a sua marca, após a aprovação da direção escolhida.</p>
+    <ul class="disclaimer-list">
+      <li>✦ Apenas referências visuais</li>
+      <li>✦ Não são a versão final</li>
+      <li>✦ Servem como ponto de partida para conversa</li>
+      <li>✦ Sua logo será criada sob medida para você</li>
+    </ul>
+  </div>
+</div>
+
+<!-- LOGO DIRECTIONS -->
+<section class="logos">
+  <div class="logos-inner">
+    <div style="text-align: center; margin-bottom: 60px;">
+      <div class="section-label">Direções Criativas</div>
+      <div class="section-title">3 caminhos para explorar</div>
+      <p class="section-desc" style="margin: 0 auto;">Cada conceito traduz a essência da sua marca de uma forma diferente. Me diga qual direção ressoa mais com você e vamos desenvolver a logo a partir dela.</p>
+    </div>
+
+    <!-- CONCEPT 1 -->
+    <div class="logo-direction">
+      <div class="logo-direction-header">
+        <div class="logo-direction-number">01</div>
+        <h3>Folha e Raiz</h3>
+      </div>
+      <p class="logo-direction-desc">Monograma "MA" integrado a elementos orgânicos que remetem a folhas, sementes e crescimento. Natureza como metáfora de cuidado, raízes e transformação. Este caminho fala de acolhimento através da conexão com a natureza.</p>
+      <div class="logo-image-grid cols-3">
+        <div class="logo-image-wrapper">
+          <span class="draft-badge">Apenas referência</span>
+          <img src="https://bastetbio.com/wp-content/uploads/2026/02/openart-image_yMgOOz9F_1772056817722_raw.jpg" alt="Direção 1 - Referência A" loading="lazy">
+        </div>
+        <div class="logo-image-wrapper">
+          <span class="draft-badge">Apenas referência</span>
+          <img src="https://bastetbio.com/wp-content/uploads/2026/02/openart-image_0FkbwHgI_1772056527207_raw.jpg" alt="Direção 1 - Referência B" loading="lazy">
+        </div>
+        <div class="logo-image-wrapper">
+          <span class="draft-badge">Apenas referência</span>
+          <img src="https://bastetbio.com/wp-content/uploads/2026/02/openart-image_KT3bpZDU_1772056799014_raw.jpg" alt="Direção 1 - Referência C" loading="lazy">
+        </div>
+      </div>
+      <div class="logo-keywords-row">
+        <span>orgânico</span>
+        <span>acolhimento</span>
+        <span>raízes</span>
+        <span>natureza</span>
+      </div>
+    </div>
+
+    <!-- CONCEPT 2 -->
+    <div class="logo-direction">
+      <div class="logo-direction-header">
+        <div class="logo-direction-number">02</div>
+        <h3>Arco Protetor</h3>
+      </div>
+      <p class="logo-direction-desc">Um arco que abraça e protege, remetendo ao gesto de acolhimento e escuta. A tipografia serif transmite autoridade acadêmica com gentileza. Este caminho fala de proteção, diálogo e presença profissional.</p>
+      <div class="logo-image-grid cols-2">
+        <div class="logo-image-wrapper">
+          <span class="draft-badge">Apenas referência</span>
+          <img src="https://bastetbio.com/wp-content/uploads/2026/02/openart-image_c1Tv6GmJ_1772056791655_raw.jpg" alt="Direção 2 - Referência A" loading="lazy">
+        </div>
+        <div class="logo-image-wrapper">
+          <span class="draft-badge">Apenas referência</span>
+          <img src="https://bastetbio.com/wp-content/uploads/2026/02/openart-image_V_jIIEJx_1772056788332_raw.jpg" alt="Direção 2 - Referência B" loading="lazy">
+        </div>
+      </div>
+      <div class="logo-keywords-row">
+        <span>proteção</span>
+        <span>diálogo</span>
+        <span>elegância</span>
+        <span>autoridade</span>
+      </div>
+    </div>
+
+    <!-- CONCEPT 3 -->
+    <div class="logo-direction">
+      <div class="logo-direction-header">
+        <div class="logo-direction-number">03</div>
+        <h3>Abraço Circular</h3>
+      </div>
+      <p class="logo-direction-desc">Formas curvas que sugerem mãos em acolhimento, envolvendo as iniciais. O círculo como espaço seguro de escuta e diálogo. Este caminho fala de segurança, empatia e conexão humana.</p>
+      <div class="logo-image-grid cols-2">
+        <div class="logo-image-wrapper">
+          <span class="draft-badge">Apenas referência</span>
+          <img src="https://bastetbio.com/wp-content/uploads/2026/02/openart-image_wpIGpC2p_1772057076070_raw.jpg" alt="Direção 3 - Referência A" loading="lazy">
+        </div>
+        <div class="logo-image-wrapper">
+          <span class="draft-badge">Apenas referência</span>
+          <img src="https://bastetbio.com/wp-content/uploads/2026/02/openart-image_-K0cpJb0_1772057076122_raw.jpg" alt="Direção 3 - Referência B" loading="lazy">
+        </div>
+      </div>
+      <div class="logo-keywords-row">
+        <span>abraço</span>
+        <span>escuta</span>
+        <span>segurança</span>
+        <span>empatia</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRÓXIMOS PASSOS -->
+<section class="next-steps">
+  <div class="section-label">Próximos Passos</div>
+  <div class="section-title">O que vem agora?</div>
+
+  <div class="steps-grid">
+    <div class="step-item">
+      <div class="step-number">01</div>
+      <h3>Sua Opinião</h3>
+      <p>Me conte o que achou! Qual direção de logo te encantou mais? As cores fazem sentido? Quer mudar algo?</p>
+    </div>
+    <div class="step-item">
+      <div class="step-number">02</div>
+      <h3>Refinamento</h3>
+      <p>Com base no seu feedback, vou criar a logo definitiva com todas as versões (horizontal, vertical, símbolo).</p>
+    </div>
+    <div class="step-item">
+      <div class="step-number">03</div>
+      <h3>Entrega Completa</h3>
+      <p>Manual de marca (15+ páginas), setup Instagram, templates Canva e Bio Site personalizado.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+  <p>Feito com cuidado para Manuela Amorim</p>
+  <span class="brand">VAD Media Group — Ingrid Aragão</span>
+</div>
+
+</body>
+</html>
